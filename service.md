@@ -7,6 +7,12 @@ permalink: /service/
 ---
    
 ### Program Committee
+  * 2028, the 26th USENIX Conference on File and Storage Technologies (FAST '28)
+  * 2027, ACM European Conference on Computer Systems (EuroSys'27)   
+  * 2027, ACM/SPEC International Conference on Performance Engineering (ICPE'27)
+  * 2026, the 18th ACM Workshop on Hot Topics in Storage and File Systems (HotStorage'26) 
+  * 2026, 6th Workshop on Challenges and Opportunities of Efficient and Performant Storage Systems (CHEOPS)
+  * 2026, ACM/SPEC International Conference on Performance Engineering (ICPE)
   * 2025, ACM International Systems and Storage Conference (Systor) 
   * 2025, ACM/IFIP/USENIX Middleware 
   * 2025, Supercomputing Tutorials Committee Member  
